@@ -51,7 +51,7 @@ jobs:
         run: |
           vendor/bin/phpstan analyse --configuration=phpstan.neon
 
-      # ---------- Laravel Pint (code style) ----------
+      # ---------- Laravel Pint (code style) se cambi una linea de coentarios ----------
       - name: Run Laravel Pint
         run: |
           vendor/bin/pint --test
